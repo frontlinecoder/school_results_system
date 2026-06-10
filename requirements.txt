@@ -1,0 +1,14 @@
+# =============================================================================
+# requirements.txt — Python dependencies
+# Licensed To: St. Lawrence Academy
+# Developed By: Zacharia Achien Dutic
+# Contact: +211928614674
+# =============================================================================
+# Install with:  pip install -r requirements.txt
+# =============================================================================
+
+pandas>=2.0.0          # Data processing and Excel reading/writing
+openpyxl>=3.1.0        # Read and write .xlsx files
+reportlab>=4.0.0       # PDF generation
+Pillow>=10.0.0         # Image handling (logos, stamps, signatures)
+# tkinter is bundled with Python 3.x — no separate install needed
